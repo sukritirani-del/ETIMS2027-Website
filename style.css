@@ -1509,3 +1509,45 @@ section {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* MOBILE OVERFLOW FIX: Paper Submission, Dates and Registration
+   Keeps the fee table scrollable within its own wrapper. */
+.submission-dates-registration,
+.submission-panel,
+.dates-panel,
+.registration-panel {
+    min-width: 0;
+    max-width: 100%;
+}
+
+@media (max-width: 760px) {
+    .submission-dates-registration {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+    }
+
+    .submission-panel,
+    .dates-panel,
+    .registration-panel {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .fee-table-wrap {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .fee-table {
+        min-width: 500px;
+    }
+
+    .registration-panel .button {
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+    }
+}
