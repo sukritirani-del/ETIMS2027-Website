@@ -69,23 +69,6 @@ section {
 }
 
 
-/* 
-   3. ACCESSIBILITY
- */
-
-/* .skip-link {
-    position: absolute;
-    left: -999px;
-    top: 10px;
-    background: var(--champagne);
-    color: var(--deep-forest);
-    padding: 10px;
-    z-index: 9999;
-}
-
-.skip-link:focus {
-    left: 10px;
-} */
 
 
 /*
